@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>tcp-block demo</title>
+	<style>
+		html, body {
+			margin: 0;
+			min-height: 100%;
+			background: #f6f8fa;
+		}
+
+		body {
+			display: grid;
+			place-items: center;
+			padding: 32px;
+			box-sizing: border-box;
+		}
+
+		video {
+			width: min(100%, 1280px);
+			max-height: calc(100vh - 64px);
+			background: #000;
+		}
+	</style>
+</head>
+<body>
+	<video controls preload="metadata">
+		<source src="tcp-block-video.mp4" type="video/mp4">
+	</video>
+</body>
+</html>
