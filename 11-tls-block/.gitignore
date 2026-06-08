@@ -1,0 +1,3 @@
+*.o
+tls-block
+.DS_Store
