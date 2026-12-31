@@ -1,0 +1,5 @@
+.DS_Store
+*.o
+*.dSYM/
+top-1m.csv
+top-1m.txt
