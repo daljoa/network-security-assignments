@@ -1,0 +1,23 @@
+# HTTP site detection rules
+alert http any any -> any any (msg:"HTTP access - facebook.com"; flow:established,to_server; http.host; content:"facebook.com"; startswith; endswith; sid:10001; rev:1;)
+alert http any any -> any any (msg:"HTTP access - yahoo.com"; flow:established,to_server; http.host; content:"yahoo.com"; startswith; endswith; sid:10002; rev:1;)
+alert http any any -> any any (msg:"HTTP access - stackoverflow.com"; flow:established,to_server; http.host; content:"stackoverflow.com"; startswith; endswith; sid:10003; rev:1;)
+alert http any any -> any any (msg:"HTTP access - github.com"; flow:established,to_server; http.host; content:"github.com"; startswith; endswith; sid:10004; rev:1;)
+alert http any any -> any any (msg:"HTTP access - wikipedia.org"; flow:established,to_server; http.host; content:"wikipedia.org"; startswith; endswith; sid:10005; rev:1;)
+alert http any any -> any any (msg:"HTTP access - openai.com"; flow:established,to_server; http.host; content:"openai.com"; startswith; endswith; sid:10006; rev:1;)
+alert http any any -> any any (msg:"HTTP access - naver.com"; flow:established,to_server; http.host; content:"naver.com"; startswith; endswith; sid:10007; rev:1;)
+alert http any any -> any any (msg:"HTTP access - daum.net"; flow:established,to_server; http.host; content:"daum.net"; startswith; endswith; sid:10008; rev:1;)
+alert http any any -> any any (msg:"HTTP access - amazon.com"; flow:established,to_server; http.host; content:"amazon.com"; startswith; endswith; sid:10009; rev:1;)
+alert http any any -> any any (msg:"HTTP access - microsoft.com"; flow:established,to_server; http.host; content:"microsoft.com"; startswith; endswith; sid:10010; rev:1;)
+
+# HTTPS site detection rules
+alert tls any any -> any any (msg:"HTTPS access - google.com"; flow:established,to_server; tls.sni; content:"google.com"; nocase; startswith; endswith; sid:10011; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - reddit.com"; flow:established,to_server; tls.sni; content:"reddit.com"; nocase; startswith; endswith; sid:10012; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - netflix.com"; flow:established,to_server; tls.sni; content:"netflix.com"; nocase; startswith; endswith; sid:10013; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - cloudflare.com"; flow:established,to_server; tls.sni; content:"cloudflare.com"; nocase; startswith; endswith; sid:10014; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - apple.com"; flow:established,to_server; tls.sni; content:"apple.com"; nocase; startswith; endswith; sid:10015; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - zoom.us"; flow:established,to_server; tls.sni; content:"zoom.us"; nocase; startswith; endswith; sid:10016; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - youtube.com"; flow:established,to_server; tls.sni; content:"youtube.com"; nocase; startswith; endswith; sid:10017; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - instagram.com"; flow:established,to_server; tls.sni; content:"instagram.com"; nocase; startswith; endswith; sid:10018; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - linkedin.com"; flow:established,to_server; tls.sni; content:"linkedin.com"; nocase; startswith; endswith; sid:10019; rev:1;)
+alert tls any any -> any any (msg:"HTTPS access - adobe.com"; flow:established,to_server; tls.sni; content:"adobe.com"; nocase; startswith; endswith; sid:10020; rev:1;)
